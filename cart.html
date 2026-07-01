@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cart | RoamPuck Preorder</title>
+    <meta name="description" content="Review RoamPuck Home and RoamPuck Go preorder selections.">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>RoamPuck</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
+          <span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+        <div class="nav-links" id="primary-nav" data-nav-links>
+          <a href="home.html">Home</a>
+          <a href="go.html">Go</a>
+          <a href="index.html#compare">Compare</a>
+          <a class="cart-link active" href="cart.html">Cart <span data-cart-count>0</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="cart-hero">
+        <div>
+          <p class="eyebrow">Preorder cart</p>
+          <h1>Reserve your RoamPuck system.</h1>
+          <p class="hero-statement">
+            This is a local prototype cart. It models preorder selections, hardware
+            totals, and monthly Go service, but does not process payment.
+          </p>
+        </div>
+        <img src="assets/generated/preorder-lineup-packaging.png" alt="RoamPuck preorder product lineup with pucks and docks.">
+      </section>
+
+      <section class="section cart-layout" aria-labelledby="cart-title">
+        <div>
+          <h2 id="cart-title">Your cart</h2>
+          <div class="cart-items" data-cart-items></div>
+          <p class="empty-cart" data-empty-cart>Your cart is empty.</p>
+          <div class="cart-actions">
+            <a class="button secondary" href="home.html">Add Home kit</a>
+            <a class="button secondary" href="go.html">Add Go kit</a>
+          </div>
+        </div>
+
+        <aside class="order-summary" aria-label="Order summary">
+          <h2>Summary</h2>
+          <div class="summary-row"><span>Hardware preorder</span><strong data-cart-subtotal>$0.00</strong></div>
+          <div class="summary-row"><span>Monthly LTE service</span><strong data-cart-monthly>$0.00/mo</strong></div>
+          <p>Go service is calculated at $19.99 per puck per month and starts when the LTE pucks activate.</p>
+          <form class="checkout-form" data-checkout-form>
+            <label for="checkout-email">Email for preorder updates</label>
+            <input id="checkout-email" name="email" type="email" placeholder="you@example.com" required>
+            <button class="button primary" type="submit">Request Preorder</button>
+            <p class="form-note" data-checkout-note aria-live="polite">No payment will be collected in this prototype.</p>
+          </form>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>RoamPuck</span></a>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="home.html">RoamPuck Home</a>
+        <a href="go.html">RoamPuck Go</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </footer>
+  </body>
+</html>
